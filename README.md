@@ -32,7 +32,7 @@
       <p>
       Personalized musical journeys based on moments in your life.
       </p>
-      <a href="https://testflight.apple.com/join/AzSCdTk5">
+      <a href="https://apps.apple.com/br/app/groovefy/id6834848003">
         <img src="https://img.shields.io/badge/↗︎%20AppStore-000000?style=flat&labelColor=white&color=000000"/>
       </a>
     </td>
