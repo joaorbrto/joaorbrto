@@ -17,7 +17,7 @@
 </p>
 
 - 💻 iOS Development Mentor at Apple Developer Academy | IFCE
-- 🎓 Computer Engineering undergraduate (7/9, graduating Dec 2027)
+- 🎓 Computer Engineering undergraduate
 - ☕️ CocoaHeads Fortaleza's member
 - 🍎 Apple Developer Academy's Alumni (2024-2025) and Resident (2026)
 
